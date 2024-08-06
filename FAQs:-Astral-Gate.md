@@ -1,7 +1,7 @@
 No support for Linux and 3D and use the default screen size
 
 **I get a modal and I have to choose the items and portals manually**
-> - Check that your role has access to the PLUS options https://discord.com/channels/317737508064591874/1035950486551015424/1119562685357502495
+> - Check that your role has access to the PLUS options
 > - Activate the option "Auto choose the best option [PLUS]"
 > - Reload the plugins, often the configuration does not take effect until the plugins are reloaded
 
